@@ -19,3 +19,4 @@ if [ "$STATUS" = "discharging" ] && [ "$NIVEL" -le "$LIMITE_BAIXO" ]; then
     notify-send -u critical -i battery-caution "Bateria fraca (${NIVEL}%)" "Conecte o carregador agora."
 fi
 
+# teste sync
