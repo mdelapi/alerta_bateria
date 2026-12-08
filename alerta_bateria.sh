@@ -20,3 +20,4 @@ if [ "$STATUS" = "discharging" ] && [ "$NIVEL" -le "$LIMITE_BAIXO" ]; then
 fi
 
 # teste sync
+# outra alteracao
