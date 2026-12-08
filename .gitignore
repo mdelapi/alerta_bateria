@@ -1,0 +1,11 @@
+# --- gerado por publicar_github.sh ---
+.DS_Store
+.idea/
+.vscode/
+*.log
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
